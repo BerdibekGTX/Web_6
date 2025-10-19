@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do App</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: #f8f8fa;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 50px;
+      gap: 40px;
+      color: #333;
+    }
+
+    .container {
+      display: flex;
+      gap: 40px;
+    }
+
+    .todo-list, .add-task {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      width: 320px;
+    }
+
+    .todo-list h2, .add-task h2 {
+      margin-bottom: 15px;
+    }
+
+
+    .task {
+      background: #f3f3f3;
+      border-radius: 6px;
+      padding: 10px;
+      margin-bottom: 10px;
+      position: relative;
+    }
+
+    .task.completed h3,
+    .task.completed p {
+      text-decoration: line-through;
+      color: gray;
+    }
+
+    .task h3 {
+      margin: 0;
+      font-size: 16px;
+    }
+
+    .task p {
+      margin: 5px 0 0;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .delete-btn {
+      position: absolute;
+      right: 8px;
+      top: 8px;
+      background: transparent;
+      border: none;
+      color: red;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    textarea {
+      resize: none;
+      height: 80px;
+    }
+
+    button {
+      background-color: lch(14.68% 0 296.81);
+      color: white;
+      border: none;
+      border-radius: 6px;
+      padding: 10px;
+      cursor: pointer;
+      font-size: 15px;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      background-color: lch(14.68% 0 296.81);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="todo-list">
+      <h2>To-do list</h2>
+      <div id="taskList"></div>
+    </div>
+
+
+    <div class="add-task">
+      <h2>Add new task</h2>
+      <form id="taskForm">
+        <label>* Title</label>
+        <input type="text" id="titleInput" placeholder="Enter title" required>
+        <label>* Description</label>
+        <textarea id="descInput" placeholder="Enter description" required></textarea>
+        <button type="submit">Add task</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script_8.js"></script>
+</body>
+</html>

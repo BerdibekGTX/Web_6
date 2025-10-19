@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task 2</title>
+  </head>
+  <body>
+    <p id="text">This is the original text.</p>
+    <button id="changeBtn">Change Text</button>
+
+    <script>
+      const paragraph = document.getElementById("text");
+      const button = document.getElementById("changeBtn");
+
+      button.addEventListener("click", function () {
+      paragraph.textContent = "The text has been changed!";
+      });
+    </script>
+    <a href="index.html">return</a>
+  </body>
+</html>
